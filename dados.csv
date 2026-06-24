@@ -1,0 +1,7 @@
+
+ID_Pedido;ID_Item;Data;Cliente;Produto;Qtd;Preco;Total;Forma_Pagamento;Status
+1;1;2026-06-20;Ana Silva;Camiseta Algodao;2;49.9;99.8;Cartao de Credito;Pago
+1;2;2026-06-21;Bruno Costa;Calca Jeans;1;119.9;119.9;Pix;Pago
+2;3;2026-06-22;Carlos Souza;Tenis Esportivo;1;249.9;249.9;Boleto;Pendente
+3;4;2026-06-23;Diana Lima;Meias Cano Alto;3;15.0;45.0;Pix;Pago
+4;5;2026-06-24;Eduardo Reis;Jaqueta Corta Vento;1;189.9;189.9;Cartao de Credito;Cancelado
