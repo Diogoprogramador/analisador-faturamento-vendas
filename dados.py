@@ -2,11 +2,10 @@ import pandas as pd
 from matplotlib import pyplot as plt
 
 # 1. Carregar os dados
-try:
-    df = pd.read_csv('dados.csv', sep=';')
-except FileNotFoundError:
-    print("❌ Erro: O arquivo 'dados.csv' não foi encontrado na mesma pasta.")
-    exit()
+df = pd.read_csv('dados.csv', sep=';')  
+print(df.head())
+
+    
 
 # Calcular o faturamento total geral para as porcentagens
 faturamento_total = df['Total'].sum()
